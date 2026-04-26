@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KikoFox16 Studios | Jeux Vidéo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #f39c12; /* Couleur Fox/Orange */
+            --dark: #1a1a1a;
+            --light: #ffffff;
+            --gray: #f4f4f4;
+            --text: #333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--gray);
+        }
+
+        header {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        /* Système de Grille Adaptatif */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .game-card {
+            background: var(--light);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .game-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .game-image {
+            width: 100%;
+            height: 200px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .game-image img {
+            max-width: 100px; /* Taille pour icône Flaticon */
+            height: auto;
+        }
+
+        .game-info {
+            padding: 1.5rem;
+        }
+
+        .game-info h3 {
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #e67e22;
+        }
+
+        /* Section Dons Spécifique */
+        .donation-section {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            margin-top: 4rem;
+            border-radius: 15px;
+        }
+
+        .donation-section h2 {
+            margin-bottom: 1rem;
+        }
+
+        .btn-donate {
+            background: #e74c3c;
+        }
+
+        .btn-donate:hover {
+            background: #c0392b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        /* Media Queries pour Mobile */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            .games-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>KikoFox16 Studios</h1>
+        <p>Créateur d'expériences numériques uniques</p>
+    </header>
+
+    <div class="container">
+        
+        <h2 style="text-align: center; margin-bottom: 1rem;">Mes Projets</h2>
+
+        <div class="games-grid">
+            <article class="game-card">
+                <div class="game-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5NoqCaawvaZmPPBawrEPjVT_b61IJnzjxZCN-Xwpkdw&s=10" alt="Icone Jeu 1">
+                </div>
+                <div class="game-info">
+                    <h3>Z-Run</h3>
+                    <p><p>Transformez votre ville en terrain de survie. Fuyez les zombies en courant réellement dans les rues. Aurez-vous le cardio nécessaire pour survivre ?</p>
+                    <a href="https://kikofox16.github.io/Z-Run/" class="btn">Jouer</a>
+                </div>
+            </article>
+                
+            <article class="game-card">
+                <div class="game-image">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1078/1078271.png" alt="Icone Jeu 3">
+                </div>
+                <div class="game-info">
+                    <h3>Multi Z-Run</h3>
+                    <p> Fuyez des zombies qui vous traquent réellement via votre GPS. Pillez des ressources en courant, jouez en coop avec vos amis et survivez le plus longtemps possible. Bougez pour de vrai, ou finissez dévoré.</p>
+                    <a href="https://kikofox16.github.io/Multi-Z-Run/" class="btn">Jouer</a>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="game-image">
+                    <img src="https://cdn-icons-png.flaticon.com/512/7555/7555333.png" alt="Icone Jeu 2">
+                </div>
+                <div class="game-info">
+                    <h3>Territory War</h3>
+                    <p>Le monde est votre terrain de jeu. Capturez des zones réelles, gérez votre empire économique et devenez le plus grand conquérant de votre ville.</p>
+                    <a href="https://kikofox16.github.io/Territory-War/" class="btn">Jouer</a>
+                </div>
+            </article>
+
+            <article class="game-card">
+                <div class="game-image">
+                    <img src="https://cdn-icons-png.flaticon.com/512/7963/7963813.png" alt="Icone Jeu 3">
+                </div>
+                <div class="game-info">
+                    <h3>Faction war</h3>
+                    <p> Ne combattez plus seul. Rejoignez une faction, regroupez-vous avec vos alliés dans le monde réel et menez votre camp à la victoire mondiale.</p>
+                    <a href="https://kikofox16.github.io/Faction-War/" class="btn">Jouer</a>
+                </div>
+            </article>
+        </div>
+
+        <section class="donation-section">
+            <h2>Soutenir KikoFox16</h2>
+            <p>Si vous aimez mes jeux et que vous voulez m'aider à en créer de nouveaux, vous pouvez faire un don ici !</p>
+            <a href="https://kikoco16.github.io/Dons-Kiko/" class="btn btn-donate">☕ Faire un don</a>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2026 KikoFox16 Studios. Tous droits réservés.
+    </footer>
+
+    <script>
+        // Petit script pour ajouter une animation fluide au scroll (optionnel)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
